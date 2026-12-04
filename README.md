@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
-- `02 Dec` [🚀 IT Park Uzbekistan hududiy startap-menejerlar uçun vençur investitsiyalar böyiça trening ötkazdi](https://t.me/startupbaseuz/9451)
-- `01 Dec` [🎬 Siz bilan bölişişni juda xohlagan öşa syurpriz!](https://t.me/startupbaseuz/9450)
-- `01 Dec` [💡 Loyihangiz bormi? “IDEATHON QARŞI 2026”ga ariza topşiring!](https://t.me/startupbaseuz/9449)
-- `30 Nov` [🧠 Barçamiz kutgan lahza — President AI Award final pitçlari!](https://t.me/startupbaseuz/9446)
-- `29 Nov` [🥇 President Tech Award: keyingi bosqiçlarda nimalar kutmoqda?](https://t.me/startupbaseuz/9443)
+- `03 Dec` [Shu bois, kompaniyasini chekka va olis tumanlarda joylashtirgan "IT-Park" rezidentlari barcha soliqlardan ozod etiladi.](https://t.me/startupbaseuz/9465)
+- `03 Dec` [Bugungi kunda "IT-Park" rezidentlari ko‘rsatayotgan xizmatlarning atigi 7 foizi sun’iy intellekt yechimlariga to‘g‘ri…](https://t.me/startupbaseuz/9464)
+- `03 Dec` [Shu bilan birga, mahalliy AT kompaniyalarning sanoat korxonalari bilan hamkorlik imkoniyatlaridan yetarlicha…](https://t.me/startupbaseuz/9463)
+- `03 Dec` [Ushbu guruhlar korxonalarda ishlab chiqarish xarajatlarini 15-20 foizga kamaytirish, o‘zbek brendlarini yuqori…](https://t.me/startupbaseuz/9462)
+- `03 Dec` [Yoşlarimiz yaratgan 4 ta startap ilk bor dunyoning nufuzli akseleratori – "Y Combinator" dasturiga qabul qilindi.](https://t.me/startupbaseuz/9461)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
