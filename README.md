@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `07 Dec` [Öqiş va örganişdan töxtamang! Dunyodagi köplab insonlarning hayotlarini yengillaştiradigan startaplarni yarating!](https://t.me/startupbaseuz/9470)
 - `04 Dec` [📰 Özbekiston va jahon texnologiyalar olamida nimalar bölyapti?](https://t.me/startupbaseuz/9469)
 - `03 Dec` [Shu bois, kompaniyasini chekka va olis tumanlarda joylashtirgan "IT-Park" rezidentlari barcha soliqlardan ozod etiladi.](https://t.me/startupbaseuz/9465)
 - `03 Dec` [Bugungi kunda "IT-Park" rezidentlari ko‘rsatayotgan xizmatlarning atigi 7 foizi sun’iy intellekt yechimlariga to‘g‘ri…](https://t.me/startupbaseuz/9464)
 - `03 Dec` [Shu bilan birga, mahalliy AT kompaniyalarning sanoat korxonalari bilan hamkorlik imkoniyatlaridan yetarlicha…](https://t.me/startupbaseuz/9463)
-- `03 Dec` [Ushbu guruhlar korxonalarda ishlab chiqarish xarajatlarini 15-20 foizga kamaytirish, o‘zbek brendlarini yuqori…](https://t.me/startupbaseuz/9462)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
