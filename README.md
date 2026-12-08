@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `08 Dec` [🇺🇿 8-dekabr — Özbekiston Respublikasi Konstitutsiyasi kuni!](https://t.me/startupbaseuz/9474)
 - `07 Dec` [💚 IT Park Ventures - a 2-year path for the development of Uzbekistan's venture ecosystem!](https://t.me/startupbaseuz/9473)
 - `07 Dec` [Cursor orqali quyidagi işlarni bajariş mumkin](https://t.me/startupbaseuz/9472)
 - `07 Dec` [Öqiş va örganişdan töxtamang! Dunyodagi köplab insonlarning hayotlarini yengillaştiradigan startaplarni yarating!](https://t.me/startupbaseuz/9470)
 - `04 Dec` [📰 Özbekiston va jahon texnologiyalar olamida nimalar bölyapti?](https://t.me/startupbaseuz/9469)
-- `03 Dec` [Shu bois, kompaniyasini chekka va olis tumanlarda joylashtirgan "IT-Park" rezidentlari barcha soliqlardan ozod etiladi.](https://t.me/startupbaseuz/9465)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
