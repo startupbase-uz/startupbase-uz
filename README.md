@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
-- `11 Dec` [♟ Javohir Sindarov – jahon çempioni!](https://t.me/startupbaseuz/9503)
-- `10 Dec` [🚀 Birinchi shartnomadagi katta nom: investor uchun shuning o‘zi yetarlimi?](https://t.me/startupbaseuz/9502)
-- `10 Dec` [⚡️ Ğoyangizni jamoa bilan loyihaga aylantiring — Sarbon Universitetidagi IDEATHON’da qatnaşing!](https://t.me/startupbaseuz/9500)
-- `10 Dec` [⚡️ President AI Award 2026: final pitçlari davom etmoqda!](https://t.me/startupbaseuz/9499)
-- `10 Dec` [🎙 President AI Award 2026: 11 ta startap öz loyihalarini taqdim etdi](https://t.me/startupbaseuz/9488)
+- `11 Dec` [🎬 Har bir startap ortida — ğoya, jamoa va katta maqsad!](https://t.me/startupbaseuz/9518)
+- `11 Dec` [🥇 President Tech Award 2026: Best Startup Project final pitçlari yakunlandi!](https://t.me/startupbaseuz/9508)
+- `11 Dec` [🔥 Barçamiz kutgan lahza yetib keldi — Özbekistonning eng istiqbolli startaplari taqdirlanadi!](https://t.me/startupbaseuz/9506)
+- `11 Dec` [🚀Kuchli mahsulot korporatsiya bilan ishlash uchun yetarlimi?](https://t.me/startupbaseuz/9505)
+- `11 Dec` [▶️ President Tech Award 2026: Best Startup Project pitçlaridan jonli efir boshlanmoqda!](https://t.me/startupbaseuz/9504)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
