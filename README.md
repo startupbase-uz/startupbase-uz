@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `12 Dec` [🎙 Final pitçlari yakunlandi — ertaga ğoliblarni taqdirlaymiz!](https://t.me/startupbaseuz/9522)
 - `12 Dec` [🔥 100 dan ortiq «yakkaşox» yetiştirgan dunyoning eng nufuzli akseleratoriga kirişni istaysizmi?](https://t.me/startupbaseuz/9521)
 - `12 Dec` [➡️ Dasturiy ğoyangizni loyihaga aylantiring — Surxondaryodagi Dekabr Ideatonida qatnaşing!](https://t.me/startupbaseuz/9520)
 - `11 Dec` [🎬 Har bir startap ortida — ğoya, jamoa va katta maqsad!](https://t.me/startupbaseuz/9518)
 - `11 Dec` [🥇 President Tech Award 2026: Best Startup Project final pitçlari yakunlandi!](https://t.me/startupbaseuz/9508)
-- `11 Dec` [🔥 Barçamiz kutgan lahza yetib keldi — Özbekistonning eng istiqbolli startaplari taqdirlanadi!](https://t.me/startupbaseuz/9506)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
