@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `16 Dec` [❓ Hali savdo boşlanmagan bölsa, bu raqam qayerdan keladi?](https://t.me/startupbaseuz/9599)
+- `16 Dec` [🥇 President Tech Award 2026 ğoliblaridan biri DOMPLAN Ummonda yangi loyiha boşladi!](https://t.me/startupbaseuz/9598)
 - `15 Dec` [📈 Yaxşi xabar: Sun’iy intellekt böyiça xalqaro reytingda Özbekiston uç yilda 35 poğonaga kötarilib, 52-örinni egalladi](https://t.me/startupbaseuz/9597)
 - `15 Dec` [Great technology deserves global opportunities.](https://t.me/startupbaseuz/9596)
 - `15 Dec` [⚡️ Ğoyangizni loyihaga aylantiring — Xorazmdagi Hackathon 2026’da qatnaşing!](https://t.me/startupbaseuz/9594)
-- `15 Dec` [🇯🇵 IT Park Uzbekistan Özbekiston startaplarining Yaponiya bozoriga çiqiş imkoniyatlarini kengaytirmoqda](https://t.me/startupbaseuz/9589)
-- `14 Dec` [ElevenLabs yordamida nimalar qiliş mumkin?](https://t.me/startupbaseuz/9587)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
