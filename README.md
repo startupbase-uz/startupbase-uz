@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `17 Dec` [🦄 Har bir startap unicorn bölişi şartmi? Umar Munshi bilan barqaror biznes quriş haqida masterklass!](https://t.me/startupbaseuz/9602)
+- `17 Dec` [🚀 IT Park Ventures portfelidagi startaplar $10 minggacha OpenAI API kreditlarini oladi](https://t.me/startupbaseuz/9601)
+- `17 Dec` [🤔 Global startap böliş uçun birinçi kundanoq bir neçta bozorga çiqiş kerakmi?](https://t.me/startupbaseuz/9600)
 - `16 Dec` [❓ Hali savdo boşlanmagan bölsa, bu raqam qayerdan keladi?](https://t.me/startupbaseuz/9599)
 - `16 Dec` [🥇 President Tech Award 2026 ğoliblaridan biri DOMPLAN Ummonda yangi loyiha boşladi!](https://t.me/startupbaseuz/9598)
-- `15 Dec` [📈 Yaxşi xabar: Sun’iy intellekt böyiça xalqaro reytingda Özbekiston uç yilda 35 poğonaga kötarilib, 52-örinni egalladi](https://t.me/startupbaseuz/9597)
-- `15 Dec` [Great technology deserves global opportunities.](https://t.me/startupbaseuz/9596)
-- `15 Dec` [⚡️ Ğoyangizni loyihaga aylantiring — Xorazmdagi Hackathon 2026’da qatnaşing!](https://t.me/startupbaseuz/9594)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
