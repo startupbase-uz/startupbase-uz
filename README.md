@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `21 Dec` [U orqali nimalar qiliş mumkin?](https://t.me/startupbaseuz/9615)
+- `21 Dec` [🚀 IT Park Uzbekistan va 500 Global yangi vençur fondini taşkil etiş böyiça dastlabki kelişuvga erişdi](https://t.me/startupbaseuz/9611)
+- `21 Dec` [🎉 Bir yil, 14 ta hudud va minglab ğoyalar — National AI Hackathon katta finalga yetib keldi!](https://t.me/startupbaseuz/9610)
 - `19 Dec` [🌍 Think bigger. Reach further. Grow globally.](https://t.me/startupbaseuz/9609)
 - `18 Dec` [📰 Özbekiston va jahon texnologiyalar olamida nimalar bölyapti?](https://t.me/startupbaseuz/9608)
-- `18 Dec` [1 800 ta ariza, 85 ta finalçi va 6 million dollar: President Tech Award va President AI Award natijalari efirda](https://t.me/startupbaseuz/9607)
-- `18 Dec` [⚡️ SI sohasidagi ğoyangizni startapga aylantiring — Namangandagi AI Infrastructure Ideathon 2026’da qatnaşing!](https://t.me/startupbaseuz/9606)
-- `17 Dec` [⚡️ Loyihangiz mijozlarga kerakmi? Taxminlarni haqiqiy fikrlar bilan tekşiring!](https://t.me/startupbaseuz/9604)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
