@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `23 Dec` [🚀 Lucia Perttuladan özbekistonlik startap asosçilariga ikki muhim tavsiya](https://t.me/startupbaseuz/9624)
 - `21 Dec` [🥇Tashkent ranks 1st among 100 cities in the Capital57 ranking!](https://t.me/startupbaseuz/9616)
 - `21 Dec` [U orqali nimalar qiliş mumkin?](https://t.me/startupbaseuz/9615)
 - `21 Dec` [🚀 IT Park Uzbekistan va 500 Global yangi vençur fondini taşkil etiş böyiça dastlabki kelişuvga erişdi](https://t.me/startupbaseuz/9611)
 - `21 Dec` [🎉 Bir yil, 14 ta hudud va minglab ğoyalar — National AI Hackathon katta finalga yetib keldi!](https://t.me/startupbaseuz/9610)
-- `19 Dec` [🌍 Think bigger. Reach further. Grow globally.](https://t.me/startupbaseuz/9609)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
