@@ -30,11 +30,11 @@ StartupBase brings together promising startups, their founders, partners and inv
 </p>
 
 <!-- TELEGRAM:START -->
+- `26 Dec` [🇯🇵 Özbekiston startaplari Yaponiyadagi akseleratsiya dasturini muvaffaqiyatli yakunladi](https://t.me/startupbaseuz/9650)
 - `25 Dec` [🎬 Qiziqarli sinovlar, raqobat va final oldidan hayajon!](https://t.me/startupbaseuz/9649)
 - `25 Dec` [📰 Özbekiston va jahon texnologiyalar olamida nimalar bölyapti?](https://t.me/startupbaseuz/9648)
 - `25 Dec` [⌨️ Yangi alifboga moslaşişni texnologiyalarga topşiring!](https://t.me/startupbaseuz/9634)
 - `24 Dec` [🇺🇿 Lucia Perttula Özbekistondagi 5 million dollarlik startap tanlovi va jadal rivojlanayotgan startap ekotizimi haqida](https://t.me/startupbaseuz/9633)
-- `24 Dec` [⚡️ FinTech sohasida ğoyangiz yoki dastlabki prototipingiz bormi?](https://t.me/startupbaseuz/9632)
 <!-- TELEGRAM:END -->
 
 <p align="center"><sub>Have a question? Write to <a href="mailto:info@startupbase.uz">info@startupbase.uz</a></sub></p>
